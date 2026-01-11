@@ -1,0 +1,22 @@
+[
+  {
+    "source_ip": "192.168.1.100",
+    "event_type": "login_fail",
+    "severity": 7
+  },
+  {
+    "source_ip": "192.168.1.100",
+    "event_type": "login_fail",
+    "severity": 8
+  },
+  {
+    "source_ip": "10.0.0.45",
+    "event_type": "malware_detect",
+    "severity": 9
+  },
+  {
+    "source_ip": "172.16.0.22",
+    "event_type": "brute_force_attempt",
+    "severity": 6
+  }
+]

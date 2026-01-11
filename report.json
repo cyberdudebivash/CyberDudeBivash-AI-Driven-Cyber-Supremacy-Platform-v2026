@@ -1,0 +1,53 @@
+{
+  "correlations": {
+    "192.168.1.100_login_fail": [
+      {
+        "timestamp": "2026-01-11T14:41:02.678551",
+        "source_ip": "192.168.1.100",
+        "event_type": "login_fail",
+        "severity": 7
+      },
+      {
+        "timestamp": "2026-01-11T14:41:02.678577",
+        "source_ip": "192.168.1.100",
+        "event_type": "login_fail",
+        "severity": 8
+      }
+    ],
+    "10.0.0.45_malware_detect": [
+      {
+        "timestamp": "2026-01-11T14:41:02.678582",
+        "source_ip": "10.0.0.45",
+        "event_type": "malware_detect",
+        "severity": 9
+      }
+    ],
+    "172.16.0.22_brute_force_attempt": [
+      {
+        "timestamp": "2026-01-11T14:41:02.678585",
+        "source_ip": "172.16.0.22",
+        "event_type": "brute_force_attempt",
+        "severity": 6
+      }
+    ]
+  },
+  "predictions": [
+    {
+      "predicted_attack": "Potential login_fail campaign from 192.168.1.100",
+      "confidence": 0.7647220298327742,
+      "timestamp": "2026-01-11T14:41:02.788813"
+    }
+  ],
+  "playbooks": [
+    {
+      "steps": [
+        "Isolate affected IP",
+        "Run full EDR scan",
+        "Notify SOC team",
+        "Correlate with global intel"
+      ],
+      "priority": "medium"
+    }
+  ],
+  "summary": "Processed 3 correlated groups, predicted 1 attacks."
+}
